@@ -7,12 +7,15 @@ cask "vidpreview" do
   desc "QuickLook extension for native video preview"
   homepage "https://github.com/ptaru/VidPreview"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia"
 
   app "VidPreview.app"
+  zap trash: [
+    "~/Library/Application Scripts/uk.tarun.VidPreview",
+    "~/Library/Application Scripts/uk.tarun.VidPreview.VidPreviewQuickLook",
+    "~/Library/Application Scripts/uk.tarun.VidPreview.VidPreviewThumbnail",
+    "~/Library/Containers/uk.tarun.VidPreview",
+    "~/Library/Containers/uk.tarun.VidPreview.VidPreviewQuickLook",
+    "~/Library/Containers/uk.tarun.VidPreview.VidPreviewThumbnail",
+  ]
 end
