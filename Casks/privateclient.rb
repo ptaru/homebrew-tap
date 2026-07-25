@@ -7,12 +7,7 @@ cask "privateclient" do
   desc "Unofficial client for Private Internet Access"
   homepage "https://github.com/ptaru/PrivateClient"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "PrivateClient.app"
 end

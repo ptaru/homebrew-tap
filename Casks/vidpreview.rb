@@ -7,7 +7,7 @@ cask "vidpreview" do
   desc "QuickLook extension for native video preview"
   homepage "https://github.com/ptaru/VidPreview"
 
-  depends_on macos: :sequoia"
+  depends_on macos: :sequoia
 
   app "VidPreview.app"
   zap trash: [
