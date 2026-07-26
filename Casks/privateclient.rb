@@ -10,4 +10,10 @@ cask "privateclient" do
   depends_on macos: :tahoe
 
   app "PrivateClient.app"
+  zap trash: [
+    "~/Library/Application Scripts/uk.tarun.PrivateClient",
+    "~/Library/Application Scripts/group.uk.tarun.PrivateClient",
+    "~/Library/Containers/uk.tarun.PrivateClient",
+    "~/Library/Group Containers/group.uk.tarun.PrivateClient",
+  ]
 end
