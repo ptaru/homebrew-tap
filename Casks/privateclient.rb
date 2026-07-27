@@ -7,12 +7,13 @@ cask "privateclient" do
   desc "Unofficial client for Private Internet Access"
   homepage "https://github.com/ptaru/PrivateClient"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
   depends_on macos: :tahoe
 
   app "PrivateClient.app"
+  zap trash: [
+    "~/Library/Application Scripts/uk.tarun.PrivateClient",
+    "~/Library/Application Scripts/group.uk.tarun.PrivateClient",
+    "~/Library/Containers/uk.tarun.PrivateClient",
+    "~/Library/Group Containers/group.uk.tarun.PrivateClient",
+  ]
 end
