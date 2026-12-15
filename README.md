@@ -2,12 +2,18 @@ This repository contains Homebrew Casks and Formulae for tools maintained by @pt
 
 ## Available Casks
 
-### VidPreview
-A QuickLook extension for macOS that enables native video preview in Finder for formats not natively supported by macOS.
+### VidCore
+A native video player for macOS with HDR, optical-disc playback and Metal picture processing. Previously published as VidPreview; Homebrew migrates existing VidPreview installations to the new cask name.
 
 **Installation:**
 ```bash
-brew install --cask ptaru/tap/vidpreview
+brew install --cask ptaru/tap/vidcore
+```
+
+If you previously installed `vidpreview`, update and upgrade through the new name:
+```bash
+brew update
+brew upgrade --cask vidcore
 ```
 
 ### PrivateClient
@@ -27,6 +33,6 @@ brew tap ptaru/tap
 
 Then install the available tools as usual:
 ```bash
-brew install --cask vidpreview
+brew install --cask vidcore
 brew install --cask privateclient
 ```
