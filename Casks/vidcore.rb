@@ -1,6 +1,6 @@
 cask "vidcore" do
-  version "1.0"
-  sha256 "babe57c4bae03560b392fd6e6b861ebf1ed51952166422041f1bdf2b14c9c6f8"
+  version "1.0-18"
+  sha256 "e5a448ae356c3dababca1b9850222bd01dba0c7300e1658a36efe7d7a88267cd"
 
   url "https://github.com/ptaru/VidCore/releases/download/#{version}/VidCore-#{version}.dmg"
   name "VidCore"
